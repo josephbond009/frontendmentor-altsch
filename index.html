@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Mentor | Interactive card details form</title>
+  </head>
+  <body>
+    <main>
+      <!-- Card Display -->
+      <section class="card-display">
+        <!-- Back of the card -->
+        <div class="card card-back">
+          <img src="images/bg-card-back.png" alt="Card back" />
+          <p class="card-cvc">000</p>
+        </div>
+
+        <!-- Front of the card -->
+        <div class="card card-front">
+          <img
+            class="card-bg"
+            src="images/bg-card-front.png"
+            alt="Card front"
+          />
+          <!-- <img class="card-logo" src="images/card-logo.svg" alt="Card logo" /> -->
+          <p class="card-number">0000 0000 0000 0000</p>
+          <div class="card-info">
+            <span class="card-holder">JANE APPLESEED</span>
+            <span class="card-expiry">00/00</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Form Section -->
+      <section class="form-section">
+        <form id="card-form" novalidate>
+          <!-- Cardholder Name -->
+          <div class="form-field">
+            <label for="cardholder-name">Cardholder Name</label>
+            <input
+              type="text"
+              id="cardholder-name"
+              placeholder="e.g. Jane Appleseed"
+              required
+            />
+            <span class="error-placeholder"></span>
+          </div>
+
+          <!-- Card Number -->
+          <div class="form-field">
+            <label for="card-number">Card Number</label>
+            <input
+              type="text"
+              id="card-number"
+              placeholder="e.g. 1234 5678 9123 0000"
+              required
+            />
+            <span class="error-placeholder"></span>
+          </div>
+
+          <!-- Expiry Date & CVC -->
+          <div class="input-row">
+            <div class="input-group expiry">
+              <label for="exp-month">Exp. Date (MM/YY)</label>
+              <div class="expiry-fields">
+                <div class="form-field">
+                  <input type="text" id="exp-month" placeholder="MM" required />
+                  <span class="error-placeholder"></span>
+                </div>
+                <div class="form-field">
+                  <input type="text" id="exp-year" placeholder="YY" required />
+                  <span class="error-placeholder"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="input-group cvc">
+              <label for="cvc">CVC</label>
+              <div class="form-field">
+                <input type="text" id="cvc" placeholder="e.g. 123" required />
+                <span class="error-placeholder"></span>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit">Confirm</button>
+
+          <footer class="attribution">
+            Challenge by
+            <a
+              href="https://www.frontendmentor.io?ref=challenge"
+              target="_blank"
+              >Frontend Mentor</a
+            >. Coded by <a href="#">Joseph Aziguene</a>.
+          </footer>
+        </form>
+
+        <!-- Completed State -->
+        <div class="thank-you hidden">
+          <img src="images/icon-complete.svg" alt="Completed icon" />
+          <h2>Thank you!</h2>
+          <p>We’ve added your card details</p>
+          <button class="continue-btn">Continue</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
